@@ -185,6 +185,18 @@ fun AboutScreen(onBack: () -> Unit) {
                     fontWeight = FontWeight.SemiBold,
                     textAlign = TextAlign.Center
                 )
+                Text(
+                    text = "© 2026 Pranav and Prathyush • MIT License",
+                    color = ZenColors.TextMuted,
+                    style = MaterialTheme.typography.labelSmall,
+                    textAlign = TextAlign.Center
+                )
+                Text(
+                    text = "Free to use, share, and clone with credit to Pranav and Prathyush.",
+                    color = ZenColors.TextMuted,
+                    style = MaterialTheme.typography.bodySmall,
+                    textAlign = TextAlign.Center
+                )
             }
         }
     }

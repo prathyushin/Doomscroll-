@@ -103,6 +103,13 @@ gradle testDebugUnitTest assembleDebug
 
 The compiled APK is output to `app/build/outputs/apk/debug/app-debug.apk`.
 
+## Copyright, attribution & brand notice
+
+**© 2026 Pranav and Prathyush.** Licensed under the [MIT License](LICENSE) (see [NOTICE](NOTICE)).
+
+- **Free to use, share, and clone:** Anyone can use, share, or build on Doom Scroll at no cost, **as long as you keep the copyright notice and clearly credit Pranav and Prathyush** in your app, repository, or redistribution.
+- **Name & logo:** The name **Doom Scroll™** and its emblem belong to Pranav and Prathyush. If you publish a modified fork, please use a different name and icon so users aren't confused with official releases.
+
 ## Feedback & community
 
 Trying Doom Scroll from X or a group chat? If you hit a bug, have a feature idea, or want to tell us what device you're testing on, [open an issue here](https://github.com/prathyushin/Doomscroll-/issues), we read everything.
