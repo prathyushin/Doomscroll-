@@ -23,6 +23,20 @@
 
 ---
 
+
+## Screenshots
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center"><img src="docs/screenshots/ig_hidden_dock.jpg" width="190" alt="Instagram without Reels and tucked dock handle"/><br/><sub><b>No Reels + Tucked Handle</b></sub></td>
+      <td align="center"><img src="docs/screenshots/ig_glass_dock.jpg" width="190" alt="Auto-hiding liquid-glass dock"/><br/><sub><b>3s Liquid-Glass Dock</b></sub></td>
+      <td align="center"><img src="docs/screenshots/dashboard.jpg" width="190" alt="Doom Scroll Dashboard"/><br/><sub><b>Session &amp; Pause Controls</b></sub></td>
+      <td align="center"><img src="docs/screenshots/controls.jpg" width="190" alt="Focus Schedule, Story Controls, Privacy &amp; About"/><br/><sub><b>Focus, Stories &amp; Privacy</b></sub></td>
+    </tr>
+  </table>
+</div>
+
 ## Why Doom Scroll?
 
 Deleting Instagram completely isn't realistic when friends still message you on DMs, share Stories, and tag you in posts. The real trap is opening the app to reply to one message and losing an hour to endless Reels.
