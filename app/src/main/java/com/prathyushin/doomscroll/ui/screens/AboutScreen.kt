@@ -50,7 +50,7 @@ fun AboutScreen(onBack: () -> Unit) {
     ) {
         ScreenHeader(
             title = "About",
-            subtitle = "Identity, philosophy, and craft.",
+            subtitle = "Version, privacy, and credits.",
             onBack = onBack
         )
 
@@ -112,7 +112,7 @@ fun AboutScreen(onBack: () -> Unit) {
                 }
                 Spacer(Modifier.height(14.dp))
                 Text(
-                    text = "Social connection without the algorithmic undertow.",
+                    text = "Instagram for DMs, Stories, and Search without endless Reels.",
                     color = ZenColors.TextMuted,
                     style = MaterialTheme.typography.bodyMedium,
                     textAlign = TextAlign.Center
@@ -123,7 +123,7 @@ fun AboutScreen(onBack: () -> Unit) {
         // Privacy Philosophy
         ZenGlassCard(cornerRadius = 26.dp, padding = 20.dp) {
             Text(
-                text = "PRIVACY PHILOSOPHY",
+                text = "PRIVACY",
                 color = ZenColors.Mint,
                 style = MaterialTheme.typography.labelMedium,
                 fontWeight = FontWeight.Bold,
@@ -137,7 +137,7 @@ fun AboutScreen(onBack: () -> Unit) {
             )
             Spacer(Modifier.height(10.dp))
             Text(
-                text = "Calm technology should respect your attention and your privacy equally—never feeling like punishment.",
+                text = "Made to cut out mindless scrolling without locking you out of your phone.",
                 color = ZenColors.TextMuted,
                 style = MaterialTheme.typography.bodySmall
             )
@@ -173,7 +173,7 @@ fun AboutScreen(onBack: () -> Unit) {
                 )
                 Spacer(Modifier.height(2.dp))
                 Text(
-                    text = "CRAFTED INDEPENDENTLY",
+                    text = "CREDITS",
                     color = ZenColors.TextMuted,
                     style = MaterialTheme.typography.labelSmall,
                     letterSpacing = 1.4.sp

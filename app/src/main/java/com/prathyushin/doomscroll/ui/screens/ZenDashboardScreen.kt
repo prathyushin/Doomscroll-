@@ -287,7 +287,7 @@ fun ZenDashboardScreen(
             ZenGlassPillRow(
                 title = "About Doom Scroll",
                 subtitle = "v2.1.3 Zen • Built by Pranav and Prathyush",
-                badgeGlyph = "✦",
+                badgeGlyph = "i",
                 onClick = { onNavigate(ZenDestination.ABOUT) }
             )
         }

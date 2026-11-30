@@ -52,7 +52,7 @@
 
 Deleting Instagram completely isn't realistic when friends still message you on DMs, share Stories, and tag you in posts. The real trap is opening the app to reply to one message and losing an hour to endless Reels.
 
-**Doom Scroll** is a lightweight Android app that opens straight into Instagram while quietly removing the addictive parts—so you stay connected without getting pulled into mindless scrolling.
+**Doom Scroll** is a lightweight Android app that opens straight into Instagram while quietly removing the addictive parts so you stay connected without getting pulled into endless scrolling.
 
 ## What stays vs. what's blocked
 
@@ -67,7 +67,7 @@ Deleting Instagram completely isn't realistic when friends still message you on 
 ## Highlights in `v2.1.3` (Zen)
 
 - **Opens straight into Instagram:** Zero friction, no setup walls, and no guilt-tripping "why are you opening this app?" popups.
-- **Auto-hiding liquid-glass dock:** A minimal translucent handle sits quietly at the bottom edge. Tap it to open Settings—it tucks itself back away automatically after 3 seconds.
+- **Auto-hiding liquid-glass dock:** A minimal translucent handle sits quietly at the bottom edge. Tap it to open Settings, and it hides again after 3 seconds.
 - **Focus schedules:** Set workday or overnight wind-down hours (with full midnight wrap-around support) for stricter Reels blocking and shorter limits.
 - **Gentle session pauses:** Set your own comfortable session limit and cooldown. Doom Scroll nudges you calmly instead of locking you out.
 - **Local Story controls:** Long-press any Story tile (or add a username in Story Controls) to mute it locally inside Doom Scroll without touching your Instagram account settings.
@@ -105,7 +105,7 @@ The compiled APK is output to `app/build/outputs/apk/debug/app-debug.apk`.
 
 ## Feedback & community
 
-Trying Doom Scroll from X or a group chat? If you hit a bug, have a feature idea, or want to tell us what device you're testing on, [open an issue here](https://github.com/prathyushin/Doomscroll-/issues)—we read everything.
+Trying Doom Scroll from X or a group chat? If you hit a bug, have a feature idea, or want to tell us what device you're testing on, [open an issue here](https://github.com/prathyushin/Doomscroll-/issues), we read everything.
 
 ---
 

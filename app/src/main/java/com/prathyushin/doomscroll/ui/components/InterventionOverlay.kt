@@ -49,21 +49,21 @@ fun GentlePauseOverlay(
             DoomEmblem(modifier = Modifier.size(52.dp))
             Spacer(Modifier.height(16.dp))
             Text(
-                text = "GENTLE PAUSE",
+                text = "QUICK BREAK",
                 color = ZenColors.Mint,
                 style = MaterialTheme.typography.labelMedium,
                 fontWeight = FontWeight.Bold
             )
             Spacer(Modifier.height(6.dp))
             Text(
-                text = "Take a quiet breath",
+                text = "Want to wrap up?",
                 color = ZenColors.TextPrimary,
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Bold
             )
             Spacer(Modifier.height(8.dp))
             Text(
-                text = "$reason (${sessionMinutes}m this session). You can step back to Zen or continue with intention.",
+                text = "$reason (${sessionMinutes}m so far). You can close out now or keep going.",
                 color = ZenColors.TextMuted,
                 style = MaterialTheme.typography.bodyMedium
             )
@@ -80,7 +80,7 @@ fun GentlePauseOverlay(
                         contentColor = ZenColors.Charcoal
                     )
                 ) {
-                    Text("Return to Zen", fontWeight = FontWeight.Bold)
+                    Text("Done for now", fontWeight = FontWeight.Bold)
                 }
                 OutlinedButton(
                     onClick = onContinueIntentionally,
@@ -90,7 +90,7 @@ fun GentlePauseOverlay(
                     shape = RoundedCornerShape(16.dp),
                     colors = ButtonDefaults.outlinedButtonColors(contentColor = Color.White)
                 ) {
-                    Text("Continue intentionally")
+                    Text("Keep going")
                 }
             }
         }
