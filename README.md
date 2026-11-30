@@ -27,14 +27,25 @@
 ## Screenshots
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center"><img src="docs/screenshots/ig_hidden_dock.jpg" width="190" alt="Instagram without Reels and tucked dock handle"/><br/><sub><b>No Reels + Tucked Handle</b></sub></td>
-      <td align="center"><img src="docs/screenshots/ig_glass_dock.jpg" width="190" alt="Auto-hiding liquid-glass dock"/><br/><sub><b>3s Liquid-Glass Dock</b></sub></td>
-      <td align="center"><img src="docs/screenshots/dashboard.jpg" width="190" alt="Doom Scroll Dashboard"/><br/><sub><b>Session &amp; Pause Controls</b></sub></td>
-      <td align="center"><img src="docs/screenshots/controls.jpg" width="190" alt="Focus Schedule, Story Controls, Privacy &amp; About"/><br/><sub><b>Focus, Stories &amp; Privacy</b></sub></td>
-    </tr>
-  </table>
+
+<p><b>1. Instagram without Reels + Tucked Dock Handle</b></p>
+<img src="docs/screenshots/ig_hidden_dock.jpg" width="280" alt="Instagram without Reels and tucked dock handle" />
+
+<br/><br/>
+
+<p><b>2. Auto-Hiding 3-Second Liquid-Glass Dock</b></p>
+<img src="docs/screenshots/ig_glass_dock.jpg" width="280" alt="Auto-hiding liquid-glass dock" />
+
+<br/><br/>
+
+<p><b>3. Session Limits &amp; Gentle Pause Controls</b></p>
+<img src="docs/screenshots/dashboard.jpg" width="280" alt="Doom Scroll Dashboard" />
+
+<br/><br/>
+
+<p><b>4. Smart Focus, Local Story Controls &amp; Privacy</b></p>
+<img src="docs/screenshots/controls.jpg" width="280" alt="Focus Schedule, Story Controls, Privacy &amp; About" />
+
 </div>
 
 ## Why Doom Scroll?
