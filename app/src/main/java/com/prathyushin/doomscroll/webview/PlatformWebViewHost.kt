@@ -158,6 +158,41 @@ class PlatformWebViewPool(
         )
 
         wv.webViewClient = object : WebViewClient() {
+            override fun shouldInterceptRequest(
+                view: WebView?,
+                request: WebResourceRequest?
+            ): android.webkit.WebResourceResponse? {
+                if (platform != SocialPlatform.INSTAGRAM) return super.shouldInterceptRequest(view, request)
+                val uri = request?.url ?: return super.shouldInterceptRequest(view, request)
+                val host = uri.host?.lowercase().orEmpty()
+                val path = uri.path?.lowercase().orEmpty()
+                val blockedHost = host == "doubleclick.net" || host.endsWith(".doubleclick.net") ||
+                    host == "googlesyndication.com" || host.endsWith(".googlesyndication.com") ||
+                    host == "googleadservices.com" || host.endsWith(".googleadservices.com") ||
+                    host == "adnxs.com" || host.endsWith(".adnxs.com") ||
+                    host == "ads-twitter.com" || host.endsWith(".ads-twitter.com")
+                val blockedInstagramEndpoint =
+                    (host == "www.instagram.com" || host == "i.instagram.com") &&
+                    (path.startsWith("/api/v1/ads/") ||
+                        path.startsWith("/api/v1/feed/ads/") ||
+                        path.startsWith("/logging_client_events/"))
+                val blockedTrackingPixel =
+                    (host == "www.facebook.com" || host == "www.instagram.com") &&
+                    (path == "/tr" || path.startsWith("/privacy_sandbox/"))
+                return if (blockedHost || blockedInstagramEndpoint || blockedTrackingPixel) {
+                    android.webkit.WebResourceResponse(
+                        "text/plain",
+                        "utf-8",
+                        204,
+                        "No Content",
+                        emptyMap(),
+                        java.io.ByteArrayInputStream(ByteArray(0))
+                    )
+                } else {
+                    super.shouldInterceptRequest(view, request)
+                }
+            }
+
             override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean {
                 val targetUrl = request?.url?.toString() ?: return false
                 val referer = view?.url ?: lastInstagramUrl
