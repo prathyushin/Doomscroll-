@@ -41,14 +41,14 @@ import java.net.URL
 
 data class ReleaseUpdate(
     val version: String,
-    val apkUrl: String
+    val apkUrl: String,
+    val apkName: String
 )
 
 object ReleaseUpdateChecker {
     private const val PREFS = "doom_scroll_updates"
     private const val LAST_CHECK = "last_daily_check"
     private const val RELEASE_API = "https://api.github.com/repos/prathyushin/Doomscroll-/releases/latest"
-    private const val APK_NAME = "DoomScroll-v2.1.4.apk"
     private const val DAY_MS = 24L * 60L * 60L * 1000L
 
     suspend fun checkDaily(context: Context): ReleaseUpdate? = withContext(Dispatchers.IO) {
@@ -78,10 +78,11 @@ object ReleaseUpdateChecker {
             val assets = release.optJSONArray("assets") ?: return@withContext null
             for (index in 0 until assets.length()) {
                 val asset = assets.optJSONObject(index) ?: continue
-                if (asset.optString("name") == APK_NAME) {
+                val expectedApkName = "DoomScroll-v$tag.apk"
+                if (asset.optString("name") == expectedApkName) {
                     val url = asset.optString("browser_download_url")
                     if (url.startsWith("https://github.com/")) {
-                        return@withContext ReleaseUpdate(tag, url)
+                        return@withContext ReleaseUpdate(tag, url, expectedApkName)
                     }
                 }
             }
@@ -99,7 +100,7 @@ object ReleaseUpdateChecker {
             .setDescription("Downloading the latest Zen update")
             .setMimeType("application/vnd.android.package-archive")
             .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
-            .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, APK_NAME)
+            .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, update.apkName)
             .setAllowedOverMetered(true)
             .setAllowedOverRoaming(false)
         val manager = context.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager
