@@ -148,6 +148,7 @@ object WebViewScripts {
                             if (shouldHide) card.style.setProperty('display', 'none', 'important');
                         });
                     }
+                    window.__doomZenFilterFeedCards = filterFeedCards;
 
                     // Local Story mute: dim muted story tiles without modifying IG account settings
                     var muted = window.__doomZenMuted || [];
@@ -210,9 +211,11 @@ object WebViewScripts {
                         var roots = pendingRoots;
                         pendingRoots = [];
                         if (!roots.length) {
-                            filterFeedCards(document);
+                            window.__doomZenFilterFeedCards && window.__doomZenFilterFeedCards(document);
                         } else {
-                            roots.forEach(filterFeedCards);
+                            roots.forEach(function(root) {
+                                if (window.__doomZenFilterFeedCards) window.__doomZenFilterFeedCards(root);
+                            });
                         }
                     }, 180);
                 }
