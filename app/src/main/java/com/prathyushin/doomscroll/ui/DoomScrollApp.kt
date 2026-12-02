@@ -59,6 +59,9 @@ import com.prathyushin.doomscroll.model.ZenDestination
 import com.prathyushin.doomscroll.permissions.PermissionManager
 import com.prathyushin.doomscroll.ui.components.FloatingGlassDock
 import com.prathyushin.doomscroll.ui.components.GentlePauseOverlay
+import com.prathyushin.doomscroll.ui.components.ReleaseUpdate
+import com.prathyushin.doomscroll.ui.components.ReleaseUpdateChecker
+import com.prathyushin.doomscroll.ui.components.ReleaseUpdateDialog
 import com.prathyushin.doomscroll.ui.screens.AboutScreen
 import com.prathyushin.doomscroll.ui.screens.AppSelectionScreen
 import com.prathyushin.doomscroll.ui.screens.FocusScheduleScreen
@@ -94,6 +97,11 @@ fun DoomScrollApp() {
     var dockVisible by remember { mutableStateOf(false) }
     var selectedApps by remember { mutableStateOf(store.policies()) }
     var isAppResumed by remember { mutableStateOf(true) }
+    var availableUpdate by remember { mutableStateOf<ReleaseUpdate?>(null) }
+
+    LaunchedEffect(Unit) {
+        availableUpdate = ReleaseUpdateChecker.checkDaily(context.applicationContext)
+    }
 
     val connectionStates = remember { mutableStateMapOf<SocialPlatform, WebConnectionState>() }
     val errorMessages = remember { mutableStateMapOf<SocialPlatform, String?>() }
@@ -385,6 +393,17 @@ fun DoomScrollApp() {
                         sessionManager.endSessionAndReturnToZen()
                         destination = ZenDestination.DASHBOARD
                     }
+                )
+            }
+
+            availableUpdate?.let { update ->
+                ReleaseUpdateDialog(
+                    update = update,
+                    onDownload = {
+                        ReleaseUpdateChecker.download(context, update)
+                        availableUpdate = null
+                    },
+                    onDismiss = { availableUpdate = null }
                 )
             }
 
