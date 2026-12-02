@@ -126,14 +126,27 @@ object WebViewScripts {
                         }
                     }
 
-                    // Best-effort suppression of Suggested / Recommended home feed cards
-                    var spans = document.querySelectorAll('span, div');
-                    for (var i = 0; i < spans.length; i++) {
-                        var txt = (spans[i].textContent || '').trim();
-                        if (txt === 'Suggested for you' || txt === 'Suggested posts' || txt === 'Because you watched' || txt === 'Suggested Reels') {
-                            var article = spans[i].closest('article');
-                            if (article) article.style.display = 'none';
+                    // Debounced feed filtering: inspect article cards only, never every span/div.
+                    // Mark hidden cards so repeated SPA mutations do not redo the same work.
+                    function filterFeedCards(root) {
+                        var cards = [];
+                        if (root && root.matches && root.matches('article')) cards.push(root);
+                        if (root && root.querySelectorAll) {
+                            var found = root.querySelectorAll('article');
+                            for (var n = 0; n < found.length; n++) cards.push(found[n]);
                         }
+                        var labels = /^(sponsored|paid partnership|suggested for you|suggested posts|because you watched|suggested reels)$/i;
+                        cards.forEach(function(card) {
+                            if (card.getAttribute('data-doomzen-filtered') === '1') return;
+                            var lines = (card.innerText || '').split(/\\n+/).map(function(s) {
+                                return s.trim().replace(/\\s+/g, ' ');
+                            }).filter(Boolean);
+                            var shouldHide = lines.slice(0, 8).some(function(line) {
+                                return labels.test(line) || /^sponsored\\s*·/i.test(line) || /^paid partnership/i.test(line);
+                            });
+                            card.setAttribute('data-doomzen-filtered', '1');
+                            if (shouldHide) card.style.setProperty('display', 'none', 'important');
+                        });
                     }
 
                     // Local Story mute: dim muted story tiles without modifying IG account settings
@@ -185,13 +198,42 @@ object WebViewScripts {
                     setTimeout(applyIgDomFirewall, 40);
                 });
 
-                var observer = new MutationObserver(function() {
-                    applyIgDomFirewall();
+                // Keep structural route/story work separate from feed-card filtering.
+                // A short debounce coalesces Instagram's bursty React mutations.
+                var filterTimer = null;
+                var pendingRoots = [];
+                function scheduleFeedFilter(root) {
+                    if (root) pendingRoots.push(root);
+                    if (filterTimer !== null) return;
+                    filterTimer = setTimeout(function() {
+                        filterTimer = null;
+                        var roots = pendingRoots;
+                        pendingRoots = [];
+                        if (!roots.length) {
+                            filterFeedCards(document);
+                        } else {
+                            roots.forEach(filterFeedCards);
+                        }
+                    }, 180);
+                }
+                var observer = new MutationObserver(function(mutations) {
+                    var relevant = false;
+                    mutations.forEach(function(mutation) {
+                        for (var i = 0; i < mutation.addedNodes.length; i++) {
+                            var node = mutation.addedNodes[i];
+                            if (node.nodeType === 1) {
+                                scheduleFeedFilter(node);
+                                relevant = true;
+                            }
+                        }
+                    });
+                    if (relevant) return;
                 });
                 if (document.body) {
                     observer.observe(document.body, { childList: true, subtree: true });
                 }
                 applyIgDomFirewall();
+                scheduleFeedFilter(document);
             })();
         """.trimIndent()
     }
