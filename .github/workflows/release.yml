@@ -8,7 +8,7 @@ on:
       release_tag:
         description: "Stable release tag"
         required: true
-        default: "v2.0.0-zen"
+        default: "v2.1.4"
         type: string
 
 permissions:
