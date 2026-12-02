@@ -6,18 +6,18 @@
 
 **Keep Instagram DMs, Stories, and Search. Cut out the Reels rabbit hole.**
 
-[![Latest Release](https://img.shields.io/badge/release-v2.1.3%20Zen-B8F2D0?style=flat-square&labelColor=101114)](https://github.com/prathyushin/Doomscroll-/releases/tag/v2.1.3)
-[![Platform](https://img.shields.io/badge/Android-8.0%2B-1B1A1F?style=flat-square&labelColor=101114)](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.3/DoomScroll-v2.1.3.apk)
+[![Latest Release](https://img.shields.io/badge/release-v2.1.4%20Zen-B8F2D0?style=flat-square&labelColor=101114)](https://github.com/prathyushin/Doomscroll-/releases/tag/v2.1.4)
+[![Platform](https://img.shields.io/badge/Android-8.0%2B-1B1A1F?style=flat-square&labelColor=101114)](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.4/DoomScroll-v2.1.4.apk)
 [![License](https://img.shields.io/badge/license-MIT-1B1A1F?style=flat-square&labelColor=101114)](LICENSE)
 [![Privacy](https://img.shields.io/badge/tracking-zero-B8F2D0?style=flat-square&labelColor=101114)](#privacy--safety)
 
 <br/>
 
-### [⬇ Download DoomScroll-v2.1.3.apk (Android)](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.3/DoomScroll-v2.1.3.apk)
+### [⬇ Download DoomScroll-v2.1.4.apk (Android)](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.4/DoomScroll-v2.1.4.apk)
 
 *Free • Open Source • No Account Needed • No Ads*
 
-[Release Notes](https://github.com/prathyushin/Doomscroll-/releases/tag/v2.1.3) · [All Releases](https://github.com/prathyushin/Doomscroll-/releases) · [Report a Bug](https://github.com/prathyushin/Doomscroll-/issues) · [Our Studio Website](https://prathyushin.github.io)
+[Release Notes](https://github.com/prathyushin/Doomscroll-/releases/tag/v2.1.4) · [All Releases](https://github.com/prathyushin/Doomscroll-/releases) · [Report a Bug](https://github.com/prathyushin/Doomscroll-/issues) · [Our Studio Website](https://prathyushin.github.io)
 
 </div>
 
@@ -64,7 +64,7 @@ Deleting Instagram completely isn't realistic when friends still message you on 
 | **DM & Search Reels** (watch the single video you opened) | **Suggested / recommended feed clutter** suppressed |
 | **Profiles, posts, likes & comments** | **Long sessions** get a calm, optional pause |
 
-## Highlights in `v2.1.3` (Zen)
+## Highlights in `v2.1.4` (Zen)
 
 - **Opens straight into Instagram:** Zero friction, no setup walls, and no guilt-tripping "why are you opening this app?" popups.
 - **Auto-hiding liquid-glass dock:** A minimal translucent handle sits quietly at the bottom edge. Tap it to open Settings, and it hides again after 3 seconds.
@@ -74,7 +74,7 @@ Deleting Instagram completely isn't realistic when friends still message you on 
 
 ## How to install on Android (30 seconds)
 
-1. Tap **[Download DoomScroll-v2.1.3.apk](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.3/DoomScroll-v2.1.3.apk)** above.
+1. Tap **[Download DoomScroll-v2.1.4.apk](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.4/DoomScroll-v2.1.4.apk)** above.
 2. Open the downloaded `.apk` file from your notifications or Files app.
 3. If Android asks, allow **"Install unknown apps"** for your browser or file manager, then tap **Install**.
 4. Open **Doom Scroll** and sign in on Instagram's official login page.
