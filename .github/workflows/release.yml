@@ -38,13 +38,15 @@ jobs:
         run: gradle assembleDebug
 
       - name: Name release APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/DoomScroll-v2.1.4.apk
+        env:
+          RELEASE_TAG: ${{ inputs.release_tag || github.ref_name }}
+        run: cp app/build/outputs/apk/debug/app-debug.apk "app/build/outputs/apk/debug/DoomScroll-${RELEASE_TAG}.apk"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: DoomScroll-Zen-${{ inputs.release_tag || github.ref_name }}
-          path: app/build/outputs/apk/debug/DoomScroll-v2.1.4.apk
+          path: app/build/outputs/apk/debug/DoomScroll-${{ inputs.release_tag || github.ref_name }}.apk
           if-no-files-found: error
 
       - name: Publish GitHub Release
@@ -55,4 +57,4 @@ jobs:
           target_commitish: ${{ github.sha }}
           prerelease: false
           generate_release_notes: true
-          files: app/build/outputs/apk/debug/DoomScroll-v2.1.4.apk
+          files: app/build/outputs/apk/debug/DoomScroll-${{ inputs.release_tag || github.ref_name }}.apk
