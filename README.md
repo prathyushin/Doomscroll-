@@ -121,5 +121,10 @@ Trying Doom Scroll from X or a group chat? If you hit a bug, have a feature idea
 Built by **Pranav** and **Prathyush** · Licensed under [MIT](LICENSE)
 
 *Doom Scroll is an independent project and is not affiliated with or endorsed by Meta or Instagram.*
+## Disclaimer & terms
+
+- **Independent project:** Doom Scroll is an independent open-source WebView shell and is not affiliated with, endorsed by, or sponsored by Meta or Instagram.
+- **Official web login:** Sign-in happens directly on Instagram's official website inside Android's WebView. Doom Scroll does not use private APIs, scrape data, or store passwords or DMs.
+- **Use at your own discretion:** Meta controls Instagram's web interface, features, and account policies. Software is provided "as is" under the [MIT License](LICENSE) without warranty.
 
 </div>
