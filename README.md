@@ -11,7 +11,7 @@
 [![License](https://img.shields.io/badge/license-MIT-1B1A1F?style=flat-square&labelColor=101114)](LICENSE)
 [![Privacy](https://img.shields.io/badge/tracking-zero-B8F2D0?style=flat-square&labelColor=101114)](#privacy--safety)
 
-[[https://img.shields.io/github/downloads/prathyushin/Doomscroll-/latest/total?style=for-the-badge&color=10B981&label=Latest%20Downloads]](https://github.com/prathyushin/Doomscroll-/releases/latest)
+[[https://img.shields.io/github/downloads/prathyushin/Doomscroll-/total?style=for-the-badge&color=10B981&label=Downloads]](https://github.com/prathyushin/Doomscroll-/releases)
 
 <br/>
 
