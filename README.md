@@ -13,6 +13,7 @@
 
 <a href="https://github.com/prathyushin/Doomscroll-/releases"><img src="https://img.shields.io/github/downloads/prathyushin/Doomscroll-/total?style=flat-square&label=downloads&color=a7f3d0&labelColor=18181b" alt="Downloads"></a>
 
+
 <br/>
 
 ### [⬇ Download DoomScroll-v2.1.4.apk (Android)](https://github.com/prathyushin/Doomscroll-/releases/download/v2.1.4/DoomScroll-v2.1.4.apk)
